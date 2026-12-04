@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T00:20:50Z",
+  "generated_at_utc": "2026-12-04T08:53:23Z",
   "fred": {
     "DGS10": {
       "latest": {
@@ -635,14 +635,10 @@
     },
     "vix_yahoo": {
       "latest": {
-        "date": "2026-12-03",
-        "value": 18.46
+        "date": "2026-12-04",
+        "value": 21.28
       },
       "recent": [
-        {
-          "date": "2026-11-20",
-          "value": 35.89
-        },
         {
           "date": "2026-11-23",
           "value": 26.62
@@ -678,19 +674,19 @@
         {
           "date": "2026-12-03",
           "value": 18.46
+        },
+        {
+          "date": "2026-12-04",
+          "value": 21.28
         }
       ]
     },
     "kospi": {
       "latest": {
         "date": "2026-12-04",
-        "value": 5607.7998
+        "value": 5241.5498
       },
       "recent": [
-        {
-          "date": "2026-11-20",
-          "value": 4869.96
-        },
         {
           "date": "2026-11-23",
           "value": 4708.54
@@ -724,21 +720,25 @@
           "value": 5348.8599
         },
         {
+          "date": "2026-12-03",
+          "value": 5518.27
+        },
+        {
           "date": "2026-12-04",
-          "value": 5607.7998
+          "value": 5241.5498
         }
       ],
-      "ma50": 5743.57,
-      "ma200": 6519.6,
-      "pct_vs_ma200": -13.99,
-      "days_below_ma200": 38,
+      "ma50": 5706.46,
+      "ma200": 6518.87,
+      "pct_vs_ma200": -19.59,
+      "days_below_ma200": 39,
       "days_above_ma200": 0,
       "death_cross": true
     },
     "usdkrw_yahoo": {
       "latest": {
         "date": "2026-12-04",
-        "value": 1316.58
+        "value": 1323.0699
       },
       "recent": [
         {
@@ -779,15 +779,15 @@
         },
         {
           "date": "2026-12-04",
-          "value": 1316.58
+          "value": 1323.0699
         }
       ],
-      "chg_1m_pct": -1.96
+      "chg_1m_pct": -1.48
     },
     "usdjpy_yahoo": {
       "latest": {
         "date": "2026-12-04",
-        "value": 160.849
+        "value": 161.03
       },
       "recent": [
         {
@@ -828,16 +828,16 @@
         },
         {
           "date": "2026-12-04",
-          "value": 160.849
+          "value": 161.03
         }
       ],
-      "chg_1m_pct": 1.5
+      "chg_1m_pct": 1.62
     },
     "sp500_pct_above_200dma": {
       "date": "2026-12-03",
-      "value": 63.2,
+      "value": 63.1,
       "n_above": 314,
-      "n_total": 497
+      "n_total": 498
     }
   },
   "krx": {},
