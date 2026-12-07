@@ -1,16 +1,12 @@
 {
-  "generated_at_utc": "2026-12-07T09:10:52Z",
+  "generated_at_utc": "2026-12-07T23:32:17Z",
   "fred": {
     "DGS10": {
       "latest": {
-        "date": "2026-12-03",
-        "value": 5.08
+        "date": "2026-12-04",
+        "value": 5.01
       },
       "recent": [
-        {
-          "date": "2026-11-19",
-          "value": 5.04
-        },
         {
           "date": "2026-11-20",
           "value": 4.92
@@ -46,19 +42,19 @@
         {
           "date": "2026-12-03",
           "value": 5.08
+        },
+        {
+          "date": "2026-12-04",
+          "value": 5.01
         }
       ]
     },
     "DGS2": {
       "latest": {
-        "date": "2026-12-03",
-        "value": 4.86
+        "date": "2026-12-04",
+        "value": 4.79
       },
       "recent": [
-        {
-          "date": "2026-11-19",
-          "value": 4.76
-        },
         {
           "date": "2026-11-20",
           "value": 4.63
@@ -94,19 +90,19 @@
         {
           "date": "2026-12-03",
           "value": 4.86
+        },
+        {
+          "date": "2026-12-04",
+          "value": 4.79
         }
       ]
     },
     "DFEDTARU": {
       "latest": {
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "value": 4.0
       },
       "recent": [
-        {
-          "date": "2026-11-27",
-          "value": 4.0
-        },
         {
           "date": "2026-11-28",
           "value": 4.0
@@ -142,19 +138,19 @@
         {
           "date": "2026-12-06",
           "value": 4.0
+        },
+        {
+          "date": "2026-12-07",
+          "value": 4.0
         }
       ]
     },
     "BAMLH0A0HYM2": {
       "latest": {
-        "date": "2026-12-03",
-        "value": 3.48
+        "date": "2026-12-04",
+        "value": 3.55
       },
       "recent": [
-        {
-          "date": "2026-11-20",
-          "value": 3.76
-        },
         {
           "date": "2026-11-23",
           "value": 3.63
@@ -190,6 +186,10 @@
         {
           "date": "2026-12-03",
           "value": 3.48
+        },
+        {
+          "date": "2026-12-04",
+          "value": 3.55
         }
       ]
     },
@@ -483,14 +483,10 @@
     },
     "VIXCLS": {
       "latest": {
-        "date": "2026-12-03",
-        "value": 18.46
+        "date": "2026-12-04",
+        "value": 21.67
       },
       "recent": [
-        {
-          "date": "2026-11-20",
-          "value": 35.89
-        },
         {
           "date": "2026-11-23",
           "value": 26.62
@@ -526,6 +522,10 @@
         {
           "date": "2026-12-03",
           "value": 18.46
+        },
+        {
+          "date": "2026-12-04",
+          "value": 21.67
         }
       ]
     },
@@ -581,14 +581,10 @@
   "yahoo": {
     "sp500": {
       "latest": {
-        "date": "2026-12-04",
-        "value": 7297.0698
+        "date": "2026-12-07",
+        "value": 7222.54
       },
       "recent": [
-        {
-          "date": "2026-11-20",
-          "value": 6910.3901
-        },
         {
           "date": "2026-11-23",
           "value": 7237.1699
@@ -624,19 +620,23 @@
         {
           "date": "2026-12-04",
           "value": 7297.0698
+        },
+        {
+          "date": "2026-12-07",
+          "value": 7222.54
         }
       ],
-      "ma50": 7560.99,
-      "ma200": 7367.26,
-      "pct_vs_ma200": -0.95,
-      "days_below_ma200": 1,
+      "ma50": 7550.57,
+      "ma200": 7368.83,
+      "pct_vs_ma200": -1.99,
+      "days_below_ma200": 2,
       "days_above_ma200": 0,
       "death_cross": false
     },
     "vix_yahoo": {
       "latest": {
         "date": "2026-12-07",
-        "value": 21.98
+        "value": 23.26
       },
       "recent": [
         {
@@ -677,16 +677,20 @@
         },
         {
           "date": "2026-12-07",
-          "value": 21.98
+          "value": 23.26
         }
       ]
     },
     "kospi": {
       "latest": {
-        "date": "2026-12-07",
-        "value": 5223.9399
+        "date": "2026-12-04",
+        "value": 5241.5498
       },
       "recent": [
+        {
+          "date": "2026-11-23",
+          "value": 4708.54
+        },
         {
           "date": "2026-11-24",
           "value": 5006.0298
@@ -722,23 +726,19 @@
         {
           "date": "2026-12-04",
           "value": 5241.5498
-        },
-        {
-          "date": "2026-12-07",
-          "value": 5223.9399
         }
       ],
-      "ma50": 5670.58,
-      "ma200": 6518.48,
-      "pct_vs_ma200": -19.86,
-      "days_below_ma200": 40,
+      "ma50": 5706.46,
+      "ma200": 6518.87,
+      "pct_vs_ma200": -19.59,
+      "days_below_ma200": 39,
       "days_above_ma200": 0,
       "death_cross": true
     },
     "usdkrw_yahoo": {
       "latest": {
         "date": "2026-12-07",
-        "value": 1311.3101
+        "value": 1312.58
       },
       "recent": [
         {
@@ -779,15 +779,15 @@
         },
         {
           "date": "2026-12-07",
-          "value": 1311.3101
+          "value": 1312.58
         }
       ],
-      "chg_1m_pct": -3.32
+      "chg_1m_pct": -3.23
     },
     "usdjpy_yahoo": {
       "latest": {
         "date": "2026-12-07",
-        "value": 160.472
+        "value": 160.335
       },
       "recent": [
         {
@@ -828,28 +828,28 @@
         },
         {
           "date": "2026-12-07",
-          "value": 160.472
+          "value": 160.335
         }
       ],
-      "chg_1m_pct": 1.89
+      "chg_1m_pct": 1.8
     },
     "sp500_pct_above_200dma": {
-      "date": "2026-12-04",
-      "value": 62.6,
-      "n_above": 313,
+      "date": "2026-12-07",
+      "value": 60.2,
+      "n_above": 301,
       "n_total": 500
     }
   },
   "krx": {},
   "derived": {
-    "dgs10_days_above_5": 3,
+    "dgs10_days_above_5": 4,
     "dgs10_last_run_above_5": {
-      "end_date": "2026-12-03",
-      "days": 3
+      "end_date": "2026-12-04",
+      "days": 4
     },
-    "dgs2_minus_fedupper": 0.86,
+    "dgs2_minus_fedupper": 0.79,
     "hy_spread": {
-      "latest": 3.48,
+      "latest": 3.55,
       "min_6m": {
         "date": "2026-08-28",
         "value": 2.6
@@ -858,8 +858,8 @@
         "date": "2026-11-25",
         "value": 3.77
       },
-      "vs_min_6m_pp": 0.88,
-      "vs_max_6m_pp": -0.29
+      "vs_min_6m_pp": 0.95,
+      "vs_max_6m_pp": -0.22
     },
     "yen_appreciation_1m_pct": -1.54,
     "usdkrw_chg_1m_pct": 1.36,
@@ -875,7 +875,7 @@
     ],
     "vix_days_ge_25": 0,
     "vix_days_ge_30": 0,
-    "vix_days_lt_25": 5
+    "vix_days_lt_25": 6
   },
   "errors": [
     {
