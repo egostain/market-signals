@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-10T23:48:52Z",
+  "generated_at_utc": "2026-12-11T09:30:15Z",
   "fred": {
     "DGS10": {
       "latest": {
@@ -433,54 +433,6 @@
         }
       ]
     },
-    "NFCI": {
-      "latest": {
-        "date": "2026-12-04",
-        "value": -0.422
-      },
-      "recent": [
-        {
-          "date": "2026-10-02",
-          "value": -0.495
-        },
-        {
-          "date": "2026-10-09",
-          "value": -0.484
-        },
-        {
-          "date": "2026-10-16",
-          "value": -0.472
-        },
-        {
-          "date": "2026-10-23",
-          "value": -0.461
-        },
-        {
-          "date": "2026-10-30",
-          "value": -0.45
-        },
-        {
-          "date": "2026-11-06",
-          "value": -0.441
-        },
-        {
-          "date": "2026-11-13",
-          "value": -0.434
-        },
-        {
-          "date": "2026-11-20",
-          "value": -0.427
-        },
-        {
-          "date": "2026-11-27",
-          "value": -0.423
-        },
-        {
-          "date": "2026-12-04",
-          "value": -0.422
-        }
-      ]
-    },
     "VIXCLS": {
       "latest": {
         "date": "2026-12-09",
@@ -635,14 +587,10 @@
     },
     "vix_yahoo": {
       "latest": {
-        "date": "2026-12-10",
-        "value": 26.23
+        "date": "2026-12-11",
+        "value": 27.49
       },
       "recent": [
-        {
-          "date": "2026-11-27",
-          "value": 23.81
-        },
         {
           "date": "2026-11-30",
           "value": 21.96
@@ -678,23 +626,19 @@
         {
           "date": "2026-12-10",
           "value": 26.23
+        },
+        {
+          "date": "2026-12-11",
+          "value": 27.49
         }
       ]
     },
     "kospi": {
       "latest": {
-        "date": "2026-12-09",
-        "value": 5260.8799
+        "date": "2026-12-11",
+        "value": 5064.3198
       },
       "recent": [
-        {
-          "date": "2026-11-26",
-          "value": 4711.21
-        },
-        {
-          "date": "2026-11-27",
-          "value": 4915.6802
-        },
         {
           "date": "2026-11-30",
           "value": 5221.1699
@@ -726,25 +670,29 @@
         {
           "date": "2026-12-09",
           "value": 5260.8799
+        },
+        {
+          "date": "2026-12-10",
+          "value": 5351.0898
+        },
+        {
+          "date": "2026-12-11",
+          "value": 5064.3198
         }
       ],
-      "ma50": 5602.95,
-      "ma200": 6517.05,
-      "pct_vs_ma200": -19.28,
-      "days_below_ma200": 42,
+      "ma50": 5537.08,
+      "ma200": 6513.2,
+      "pct_vs_ma200": -22.25,
+      "days_below_ma200": 44,
       "days_above_ma200": 0,
       "death_cross": true
     },
     "usdkrw_yahoo": {
       "latest": {
-        "date": "2026-12-10",
-        "value": 1327.64
+        "date": "2026-12-11",
+        "value": 1326.25
       },
       "recent": [
-        {
-          "date": "2026-11-27",
-          "value": 1343.53
-        },
         {
           "date": "2026-11-30",
           "value": 1331.47
@@ -779,21 +727,21 @@
         },
         {
           "date": "2026-12-10",
-          "value": 1327.64
+          "value": 1317.1
+        },
+        {
+          "date": "2026-12-11",
+          "value": 1326.25
         }
       ],
-      "chg_1m_pct": -1.21
+      "chg_1m_pct": -1.17
     },
     "usdjpy_yahoo": {
       "latest": {
-        "date": "2026-12-10",
-        "value": 161.559
+        "date": "2026-12-11",
+        "value": 161.063
       },
       "recent": [
-        {
-          "date": "2026-11-27",
-          "value": 159.281
-        },
         {
           "date": "2026-11-30",
           "value": 159.561
@@ -828,10 +776,14 @@
         },
         {
           "date": "2026-12-10",
-          "value": 161.559
+          "value": 161.094
+        },
+        {
+          "date": "2026-12-11",
+          "value": 161.063
         }
       ],
-      "chg_1m_pct": 2.26
+      "chg_1m_pct": 1.49
     },
     "sp500_pct_above_200dma": {
       "date": "2026-12-10",
@@ -878,6 +830,10 @@
     "vix_days_lt_25": 9
   },
   "errors": [
+    {
+      "item": "fred:NFCI",
+      "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://api.stlouisfed.org/fred/series/observations?series_id=NFCI&api_key=5f880a6ad850b8025ece4b22d570d8e6&file_type=json&observation_start=2025-10-17"
+    },
     {
       "item": "krx:pykrx",
       "error": "IndexError: list index out of range"
