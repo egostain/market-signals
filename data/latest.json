@@ -1,16 +1,12 @@
 {
-  "generated_at_utc": "2026-12-11T09:30:15Z",
+  "generated_at_utc": "2026-12-11T23:38:45Z",
   "fred": {
     "DGS10": {
       "latest": {
-        "date": "2026-12-09",
-        "value": 4.92
+        "date": "2026-12-10",
+        "value": 4.93
       },
       "recent": [
-        {
-          "date": "2026-11-25",
-          "value": 4.85
-        },
         {
           "date": "2026-11-27",
           "value": 4.94
@@ -46,19 +42,19 @@
         {
           "date": "2026-12-09",
           "value": 4.92
+        },
+        {
+          "date": "2026-12-10",
+          "value": 4.93
         }
       ]
     },
     "DGS2": {
       "latest": {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "value": 4.78
       },
       "recent": [
-        {
-          "date": "2026-11-25",
-          "value": 4.61
-        },
         {
           "date": "2026-11-27",
           "value": 4.69
@@ -94,23 +90,19 @@
         {
           "date": "2026-12-09",
           "value": 4.78
+        },
+        {
+          "date": "2026-12-10",
+          "value": 4.78
         }
       ]
     },
     "DFEDTARU": {
       "latest": {
-        "date": "2026-12-09",
-        "value": 4.0
+        "date": "2026-12-11",
+        "value": 4.25
       },
       "recent": [
-        {
-          "date": "2026-11-30",
-          "value": 4.0
-        },
-        {
-          "date": "2026-12-01",
-          "value": 4.0
-        },
         {
           "date": "2026-12-02",
           "value": 4.0
@@ -142,19 +134,23 @@
         {
           "date": "2026-12-09",
           "value": 4.0
+        },
+        {
+          "date": "2026-12-10",
+          "value": 4.25
+        },
+        {
+          "date": "2026-12-11",
+          "value": 4.25
         }
       ]
     },
     "BAMLH0A0HYM2": {
       "latest": {
-        "date": "2026-12-09",
-        "value": 3.65
+        "date": "2026-12-10",
+        "value": 3.76
       },
       "recent": [
-        {
-          "date": "2026-11-26",
-          "value": 3.77
-        },
         {
           "date": "2026-11-27",
           "value": 3.68
@@ -190,6 +186,10 @@
         {
           "date": "2026-12-09",
           "value": 3.65
+        },
+        {
+          "date": "2026-12-10",
+          "value": 3.76
         }
       ]
     },
@@ -433,16 +433,60 @@
         }
       ]
     },
-    "VIXCLS": {
+    "NFCI": {
       "latest": {
-        "date": "2026-12-09",
-        "value": 20.73
+        "date": "2026-12-04",
+        "value": -0.422
       },
       "recent": [
         {
-          "date": "2026-11-26",
-          "value": 26.8
+          "date": "2026-10-02",
+          "value": -0.495
         },
+        {
+          "date": "2026-10-09",
+          "value": -0.484
+        },
+        {
+          "date": "2026-10-16",
+          "value": -0.472
+        },
+        {
+          "date": "2026-10-23",
+          "value": -0.461
+        },
+        {
+          "date": "2026-10-30",
+          "value": -0.45
+        },
+        {
+          "date": "2026-11-06",
+          "value": -0.441
+        },
+        {
+          "date": "2026-11-13",
+          "value": -0.434
+        },
+        {
+          "date": "2026-11-20",
+          "value": -0.427
+        },
+        {
+          "date": "2026-11-27",
+          "value": -0.423
+        },
+        {
+          "date": "2026-12-04",
+          "value": -0.422
+        }
+      ]
+    },
+    "VIXCLS": {
+      "latest": {
+        "date": "2026-12-10",
+        "value": 26.23
+      },
+      "recent": [
         {
           "date": "2026-11-27",
           "value": 23.76
@@ -478,19 +522,19 @@
         {
           "date": "2026-12-09",
           "value": 20.73
+        },
+        {
+          "date": "2026-12-10",
+          "value": 26.23
         }
       ]
     },
     "SP500": {
       "latest": {
-        "date": "2026-12-09",
-        "value": 7258.07
+        "date": "2026-12-10",
+        "value": 7046.57
       },
       "recent": [
-        {
-          "date": "2026-11-25",
-          "value": 7182.78
-        },
         {
           "date": "2026-11-27",
           "value": 7297.49
@@ -526,6 +570,10 @@
         {
           "date": "2026-12-09",
           "value": 7258.07
+        },
+        {
+          "date": "2026-12-10",
+          "value": 7046.57
         }
       ]
     }
@@ -533,14 +581,10 @@
   "yahoo": {
     "sp500": {
       "latest": {
-        "date": "2026-12-10",
-        "value": 7046.5698
+        "date": "2026-12-11",
+        "value": 7066.1699
       },
       "recent": [
-        {
-          "date": "2026-11-27",
-          "value": 7297.4902
-        },
         {
           "date": "2026-11-30",
           "value": 7344.73
@@ -576,19 +620,23 @@
         {
           "date": "2026-12-10",
           "value": 7046.5698
+        },
+        {
+          "date": "2026-12-11",
+          "value": 7066.1699
         }
       ],
-      "ma50": 7521.68,
-      "ma200": 7373.26,
-      "pct_vs_ma200": -4.43,
-      "days_below_ma200": 5,
+      "ma50": 7509.68,
+      "ma200": 7374.05,
+      "pct_vs_ma200": -4.18,
+      "days_below_ma200": 6,
       "days_above_ma200": 0,
       "death_cross": false
     },
     "vix_yahoo": {
       "latest": {
         "date": "2026-12-11",
-        "value": 27.49
+        "value": 23.25
       },
       "recent": [
         {
@@ -629,16 +677,20 @@
         },
         {
           "date": "2026-12-11",
-          "value": 27.49
+          "value": 23.25
         }
       ]
     },
     "kospi": {
       "latest": {
-        "date": "2026-12-11",
-        "value": 5064.3198
+        "date": "2026-12-10",
+        "value": 5351.0898
       },
       "recent": [
+        {
+          "date": "2026-11-27",
+          "value": 4915.6802
+        },
         {
           "date": "2026-11-30",
           "value": 5221.1699
@@ -674,23 +726,19 @@
         {
           "date": "2026-12-10",
           "value": 5351.0898
-        },
-        {
-          "date": "2026-12-11",
-          "value": 5064.3198
         }
       ],
-      "ma50": 5537.08,
-      "ma200": 6513.2,
-      "pct_vs_ma200": -22.25,
-      "days_below_ma200": 44,
+      "ma50": 5572.56,
+      "ma200": 6516.27,
+      "pct_vs_ma200": -17.88,
+      "days_below_ma200": 43,
       "days_above_ma200": 0,
       "death_cross": true
     },
     "usdkrw_yahoo": {
       "latest": {
         "date": "2026-12-11",
-        "value": 1326.25
+        "value": 1324.97
       },
       "recent": [
         {
@@ -731,15 +779,15 @@
         },
         {
           "date": "2026-12-11",
-          "value": 1326.25
+          "value": 1324.97
         }
       ],
-      "chg_1m_pct": -1.17
+      "chg_1m_pct": -1.26
     },
     "usdjpy_yahoo": {
       "latest": {
         "date": "2026-12-11",
-        "value": 161.063
+        "value": 161.37
       },
       "recent": [
         {
@@ -780,15 +828,15 @@
         },
         {
           "date": "2026-12-11",
-          "value": 161.063
+          "value": 161.37
         }
       ],
-      "chg_1m_pct": 1.49
+      "chg_1m_pct": 1.68
     },
     "sp500_pct_above_200dma": {
-      "date": "2026-12-10",
-      "value": 53.4,
-      "n_above": 267,
+      "date": "2026-12-11",
+      "value": 51.0,
+      "n_above": 255,
       "n_total": 500
     }
   },
@@ -799,9 +847,9 @@
       "end_date": "2026-12-08",
       "days": 6
     },
-    "dgs2_minus_fedupper": 0.78,
+    "dgs2_minus_fedupper": 0.53,
     "hy_spread": {
-      "latest": 3.65,
+      "latest": 3.76,
       "min_6m": {
         "date": "2026-08-28",
         "value": 2.6
@@ -810,8 +858,8 @@
         "date": "2026-11-25",
         "value": 3.77
       },
-      "vs_min_6m_pp": 1.05,
-      "vs_max_6m_pp": -0.12
+      "vs_min_6m_pp": 1.16,
+      "vs_max_6m_pp": -0.01
     },
     "yen_appreciation_1m_pct": -1.33,
     "usdkrw_chg_1m_pct": -1.8,
@@ -825,15 +873,11 @@
         "value": 4.0
       }
     ],
-    "vix_days_ge_25": 0,
+    "vix_days_ge_25": 1,
     "vix_days_ge_30": 0,
-    "vix_days_lt_25": 9
+    "vix_days_lt_25": 0
   },
   "errors": [
-    {
-      "item": "fred:NFCI",
-      "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://api.stlouisfed.org/fred/series/observations?series_id=NFCI&api_key=5f880a6ad850b8025ece4b22d570d8e6&file_type=json&observation_start=2025-10-17"
-    },
     {
       "item": "krx:pykrx",
       "error": "IndexError: list index out of range"
